@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="/wiki.css">
+  <title>Добавить аниме</title>
+</head>
+<body>
+  <h1>Добавить новое аниме</h1>
+  <form method="post" action="/add">
+    Название:<br>
+    <input type="text" name="title" required><br><br>
+
+    Дата выхода:<br>
+    <input type="text" name="release_date" required><br><br>
+
+    Описание:<br>
+    <textarea name="description" rows="4" cols="50" required></textarea><br><br>
+
+    <input type="submit" value="Добавить">
+  </form>
+  <p><a href="/">Назад к списку</a></p>
+</body>
+</html>

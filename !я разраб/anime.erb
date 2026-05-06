@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title><%= anime['title'] %></title>
+<link rel="stylesheet" href="/wiki.css">
+</head>
+<body>
+
+<header class="verh">
+<h1>Википедия аниме</h1>
+</header>
+
+<main class="text">
+
+<h1>
+<%= anime['title'] %>
+</h1>
+
+<p>
+<b>Описание:</b>
+<%= anime['description'] %>
+</p>
+
+<p>
+<b>Дата выхода:</b>
+<%= anime['release_date'] %>
+</p>
+
+<a href="/">← Назад</a>
+
+</main>
+
+</body>
+</html>
